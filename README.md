@@ -1,4 +1,4 @@
-# URL Router
+# URL Router has been replaced by [Open with: link & file chooser](https://play.google.com/store/apps/details?id=com.openwith.app)
 
 <p align="center">
   <img src="URLRouter.png" alt="URLRouter app icon" width="120" height="120" />
